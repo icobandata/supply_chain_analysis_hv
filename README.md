@@ -45,7 +45,7 @@ The analytics pipeline consists of four phases:
 
 <table>
   <tr>
-    <td><img src="assets/full_report.gif" width="850"></td>
+    <td><img src="assets/full_report.gif" width="790"></td>
   </tr>
 </table>
 
