@@ -45,7 +45,7 @@ The analytics pipeline consists of four phases:
 
 <table>
   <tr>
-    <td><img src="assets/full_report.gif" width="1000"></td>
+    <td><img src="assets/full_report.gif" width="700"></td>
   </tr>
 </table>
 
@@ -296,7 +296,7 @@ Minimum Projected Total Cost: $488,600.00
 BUILD: Istanbul_Hub (Fixed Cost: $400,000)
 REJECT: Amsterdam_Hub
 ```
-
+---
 
 
 
